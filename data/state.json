@@ -827,18 +827,8 @@
     }
   ],
   "last_heartbeat_utc": "2026-11-28T22:48:30Z",
-  "last_run_utc": "2026-12-02T09:03:47Z",
+  "last_run_utc": "2026-12-03T13:30:23Z",
   "runs": [
-    {
-      "alerts_emitted": 0,
-      "dry_run": false,
-      "sources_reachable": {
-        "advisories": true,
-        "seismic": true,
-        "thermal": true
-      },
-      "timestamp": "2026-11-01T21:12:19Z"
-    },
     {
       "alerts_emitted": 0,
       "dry_run": false,
@@ -1428,59 +1418,21 @@
         "thermal": true
       },
       "timestamp": "2026-12-02T09:03:47Z"
+    },
+    {
+      "alerts_emitted": 0,
+      "dry_run": false,
+      "sources_reachable": {
+        "advisories": true,
+        "seismic": true,
+        "thermal": true
+      },
+      "timestamp": "2026-12-03T13:30:23Z"
     }
   ],
   "schema_version": 1,
   "seismic_coverage_start_date": "2026-07-29",
   "seismic_events": [
-    {
-      "depth": 4.2,
-      "event_id": "47567862",
-      "latitude": 37.739,
-      "longitude": 14.874,
-      "magnitude": 1.2,
-      "origin_time": "2026-10-18T09:52:58.330000Z"
-    },
-    {
-      "depth": 5.8,
-      "event_id": "47568052",
-      "latitude": 37.739,
-      "longitude": 14.877,
-      "magnitude": 2.5,
-      "origin_time": "2026-10-18T10:02:16.000000Z"
-    },
-    {
-      "depth": 5.7,
-      "event_id": "47568132",
-      "latitude": 37.738,
-      "longitude": 14.871,
-      "magnitude": 1.4,
-      "origin_time": "2026-10-18T10:03:15.870000Z"
-    },
-    {
-      "depth": 5.4,
-      "event_id": "47568802",
-      "latitude": 37.736,
-      "longitude": 14.876,
-      "magnitude": 1.9,
-      "origin_time": "2026-10-18T11:07:53.080000Z"
-    },
-    {
-      "depth": 5.1,
-      "event_id": "47568792",
-      "latitude": 37.742,
-      "longitude": 14.883,
-      "magnitude": 1.8,
-      "origin_time": "2026-10-18T11:08:57.540000Z"
-    },
-    {
-      "depth": 4.5,
-      "event_id": "47569262",
-      "latitude": 37.742,
-      "longitude": 14.879,
-      "magnitude": 1.2,
-      "origin_time": "2026-10-18T12:21:38.600000Z"
-    },
     {
       "depth": 9.4,
       "event_id": "47583442",
@@ -1716,11 +1668,6 @@
   ],
   "thermal_daily": [
     {
-      "date": "2026-10-18",
-      "detection_count": 0,
-      "detections_available": true
-    },
-    {
       "date": "2026-10-19",
       "detection_count": 0,
       "detections_available": true
@@ -1942,6 +1889,11 @@
     },
     {
       "date": "2026-12-02",
+      "detection_count": 0,
+      "detections_available": true
+    },
+    {
+      "date": "2026-12-03",
       "detection_count": 0,
       "detections_available": true
     }
