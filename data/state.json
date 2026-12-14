@@ -827,18 +827,8 @@
     }
   ],
   "last_heartbeat_utc": "2026-12-13T19:58:01Z",
-  "last_run_utc": "2026-12-13T19:58:01Z",
+  "last_run_utc": "2026-12-14T22:44:54Z",
   "runs": [
-    {
-      "alerts_emitted": 0,
-      "dry_run": false,
-      "sources_reachable": {
-        "advisories": true,
-        "seismic": true,
-        "thermal": true
-      },
-      "timestamp": "2026-11-09T13:56:34Z"
-    },
     {
       "alerts_emitted": 0,
       "dry_run": false,
@@ -1428,27 +1418,21 @@
         "thermal": true
       },
       "timestamp": "2026-12-13T19:58:01Z"
+    },
+    {
+      "alerts_emitted": 0,
+      "dry_run": false,
+      "sources_reachable": {
+        "advisories": true,
+        "seismic": true,
+        "thermal": true
+      },
+      "timestamp": "2026-12-14T22:44:54Z"
     }
   ],
   "schema_version": 1,
   "seismic_coverage_start_date": "2026-07-29",
   "seismic_events": [
-    {
-      "depth": 5.3,
-      "event_id": "47821732",
-      "latitude": 37.762,
-      "longitude": 15.131,
-      "magnitude": 1.0,
-      "origin_time": "2026-10-30T01:43:31.670000Z"
-    },
-    {
-      "depth": 18.0,
-      "event_id": "47826222",
-      "latitude": 37.74,
-      "longitude": 15.032,
-      "magnitude": 1.4,
-      "origin_time": "2026-10-30T11:36:44.340000Z"
-    },
     {
       "depth": 14.3,
       "event_id": "47845832",
@@ -1579,11 +1563,6 @@
     }
   ],
   "thermal_daily": [
-    {
-      "date": "2026-10-29",
-      "detection_count": 0,
-      "detections_available": true
-    },
     {
       "date": "2026-10-30",
       "detection_count": 0,
@@ -1806,6 +1785,11 @@
     },
     {
       "date": "2026-12-13",
+      "detection_count": 0,
+      "detections_available": true
+    },
+    {
+      "date": "2026-12-14",
       "detection_count": 0,
       "detections_available": true
     }
