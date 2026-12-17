@@ -827,18 +827,8 @@
     }
   ],
   "last_heartbeat_utc": "2026-12-13T19:58:01Z",
-  "last_run_utc": "2026-12-16T23:26:36Z",
+  "last_run_utc": "2026-12-17T11:43:10Z",
   "runs": [
-    {
-      "alerts_emitted": 0,
-      "dry_run": false,
-      "sources_reachable": {
-        "advisories": true,
-        "seismic": true,
-        "thermal": true
-      },
-      "timestamp": "2026-11-11T12:44:47Z"
-    },
     {
       "alerts_emitted": 0,
       "dry_run": false,
@@ -1428,6 +1418,16 @@
         "thermal": true
       },
       "timestamp": "2026-12-16T23:26:36Z"
+    },
+    {
+      "alerts_emitted": 0,
+      "dry_run": false,
+      "sources_reachable": {
+        "advisories": true,
+        "seismic": true,
+        "thermal": true
+      },
+      "timestamp": "2026-12-17T11:43:10Z"
     }
   ],
   "schema_version": 1,
@@ -1539,11 +1539,6 @@
     }
   ],
   "thermal_daily": [
-    {
-      "date": "2026-11-01",
-      "detection_count": 0,
-      "detections_available": true
-    },
     {
       "date": "2026-11-02",
       "detection_count": 0,
@@ -1766,6 +1761,11 @@
     },
     {
       "date": "2026-12-16",
+      "detection_count": 0,
+      "detections_available": true
+    },
+    {
+      "date": "2026-12-17",
       "detection_count": 0,
       "detections_available": true
     }
