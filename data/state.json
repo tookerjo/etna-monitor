@@ -826,19 +826,9 @@
       "published_utc": "2026-10-30T15:41:00Z"
     }
   ],
-  "last_heartbeat_utc": "2026-12-13T19:58:01Z",
-  "last_run_utc": "2026-12-20T16:11:06Z",
+  "last_heartbeat_utc": "2026-12-20T20:35:23Z",
+  "last_run_utc": "2026-12-20T20:35:23Z",
   "runs": [
-    {
-      "alerts_emitted": 0,
-      "dry_run": false,
-      "sources_reachable": {
-        "advisories": true,
-        "seismic": true,
-        "thermal": true
-      },
-      "timestamp": "2026-11-15T21:50:56Z"
-    },
     {
       "alerts_emitted": 0,
       "dry_run": false,
@@ -1428,6 +1418,16 @@
         "thermal": true
       },
       "timestamp": "2026-12-20T16:11:06Z"
+    },
+    {
+      "alerts_emitted": 0,
+      "dry_run": false,
+      "sources_reachable": {
+        "advisories": true,
+        "seismic": true,
+        "thermal": true
+      },
+      "timestamp": "2026-12-20T20:35:23Z"
     }
   ],
   "schema_version": 1,
